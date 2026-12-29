@@ -1,0 +1,23 @@
+# Never publish credentials or local workspace data.
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+rclone.conf
+client_secret*.json
+credentials*.json
+token*.json
+.ssh/
+.claude/
+.codex/
+.gemini/
+.config/
+backups/
+memory/
+sessions/
+projects/
+private/
+logs/
+.DS_Store
